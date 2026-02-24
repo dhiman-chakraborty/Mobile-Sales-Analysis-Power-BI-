@@ -1,0 +1,426 @@
+1.From 2018–2021, which country and distributor achieved the best sales performance?
+--> Country/Distributor:
+      2018-->United Kingdom($1.93M)/Metro($0.65M)
+      2019-->Denmark($2.13)/Tottus($0.81M)
+      2020-->Canada($1.61M)/Oeschle($0.64M)
+      2021-->Colombia($3.33M)/Oeschle($1.64M)
+
+
+2.What are the seasonal sales trends across countries and distributors?
+-->
+Quarterly Seasonality (Overall Pattern)
+🔹 Revenue Trend by Quarter
+Q3 – Highest Revenue ($35.7M)
+Q1 – $33.0M
+Q2 – $31.4M
+Q4 – Lowest Revenue ($27.2M)
+
+🔹 Quantity Sold by Quarter
+Q3 – Highest (42.7K units)
+Q1 – 39.9K
+Q2 – 37.1K
+Q4 – Lowest (32.7K units)
+
+🔎 Interpretation
+Strong peak in Q3 (seasonal uplift).
+Decline in Q4 across both revenue and quantity.
+Suggests mid-year seasonal demand spike (possibly promotional cycles or market demand surge).
+Profit also follows revenue pattern → margins stable seasonally.
+
+Monthly Seasonality by Distributor
+From the Monthly Revenue Trend by Distributor chart:
+
+🔺 Peak Months
+February–March: Initial surge.
+August–September: Second strong peak.
+September appears strongest across most distributors.
+
+🔻 Low Months
+January (slow start)
+October–November (post Q3 drop)
+
+Distributor-Level Seasonality
+
+🔹 Tottus
+Most volatile distributor.
+Strong spikes in Feb and Sep.
+Significant dip in October.
+Indicates promotion-driven sales.
+
+🔹 Metro
+Moderate, steady growth.
+Peak around Aug–Sep.
+Less volatile compared to Tottus.
+
+🔹 Oeschle
+Strong performance in early months (Feb–Mar).
+Mid-year dip.
+Small recovery in Aug.
+
+🔹 Plaza Vea
+Gradual increase till mid-year.
+Stabilizes after Q3.
+
+🔹 Ripley
+Consistent but lower revenue share.
+Minor seasonal fluctuations.
+
+🔹 Saga Falabella
+Lowest overall contribution.
+Slight lift during Q3 peak.
+
+Country-Level Seasonality
+From the Country table:
+
+🇨🇴 Colombia
+Revenue: $6.95M
+Quantity: 8090
+Strong distributor diversity.
+Tottus dominates (2.5% share globally).
+
+Seasonal effect aligned with global Q3 spike.
+🇮🇪 Ireland
+Revenue: $6.69M
+Quantity: 8062
+
+Tottus again major contributor.
+Slightly more stable trend vs Colombia.
+Country Comparison Insights:
+Both countries show similar seasonal peaks (Q3 dominant).
+No drastic country-specific season deviation.
+
+Seasonal pattern appears distributor-driven rather than country-driven.
+
+Overall Seasonal Sales Pattern Summary
+Period	Trend	        Business Insight
+Q1	Moderate start	Market warming phase
+Q2	Slight dip	Demand stabilization
+Q3	🚀 Peak season	Major revenue driver
+Q4	Decline	        Post-peak slowdown
+
+
+3.How do inventory costs vary seasonally by country and distributor?
+-->
+Quarterly Inventory Cost Variation (Derived from Sales Volume)
+
+Observed Sales Pattern:
+Q3 → Highest Revenue ($35.7M) & Quantity (42.7K)
+Q1 → Moderate
+Q2 → Slight dip
+Q4 → Lowest Revenue & Quantity
+
+Inventory Cost Implication:
+Quarter	Inventory Cost Behavior	            Reason
+Q1	Moderate	                    Restocking after Q4 slowdown
+Q2	Slight reduction	            Controlled procurement
+Q3	🔺 Highest carrying cost	Pre-season  stock build-up + high turnover
+Q4	🔻 Declining holding cost	    Reduced procurement
+
+📌 Conclusion: Inventory carrying cost peaks in Q3 due to higher stocking levels and safety buffers.
+
+Distributor-Level Seasonal Inventory Cost Variation
+
+From monthly revenue trends:
+
+🔹 Tottus (Most Volatile)
+Strong spikes in Feb & Sep
+Sharp drop in Oct
+Likely maintains higher safety stock before peaks
+➡ Highest seasonal inventory cost fluctuation
+
+🔹 Metro (Stable Performer)
+Gradual build toward Aug–Sep
+Lower volatility
+➡ More predictable inventory holding cost
+
+🔹 Oeschle
+Early-year spike (Feb–Mar)
+Mid-year dip
+➡ Inventory cost concentrated in Q1 and Q3
+
+🔹 Plaza Vea
+Steady growth until mid-year
+➡ Balanced inventory cycle
+
+🔹 Ripley & Saga Falabella
+Lower sales contribution
+➡ Lower absolute inventory cost but potentially higher cost ratio (if turnover is slow)
+
+Distributor Seasonal Cost Ranking (Volatility-Based)
+
+Tottus → Highest seasonal variation
+Metro
+Oeschle
+Plaza Vea
+Ripley
+Saga Falabella
+
+Country-Level Inventory Cost Variation
+
+🇨🇴 Colombia
+Revenue: $6.95M
+More distributor diversification
+Higher sales volume
+➡ Higher absolute inventory holding cost
+➡ Seasonal spike aligned with Q3
+
+🇮🇪 Ireland
+Revenue: $6.69M
+Slightly more stable performance
+➡ Slightly lower volatility in inventory costs
+
+Country Insight:
+
+Seasonality is distributor-driven, not country-driven.
+Both countries likely experience:
+🔺 Inventory build-up before Q3
+🔻 Inventory drawdown in Q4
+
+
+4.What are the seasonal net profit trends for each country and distributor?
+-->  Country                   Distributor
+     Colombia($2.53M)          Tottus($12.6M)
+     El Salvador($2.35M)       Oeschle($11.1M)
+     Ireland($2.21M)           Plaza Vea($7.6M)
+     Denmark($2.12M)           Metro($6.7M)
+     Paraguay($2.11M)          Ripley($4.3M)
+     Guatemala($2.04M)         Saga Falabella($1.9M)
+     Brasil($1.97M)
+     Canada($1.95M)
+     United Kingdom($1.86M)
+     Germany($1.83M)
+     USA($1.82M)
+     Portugal($1.80M)
+     Spain($1.77M)
+     Peru($1.77M)
+     Chile($1.75M)
+     Bolivia($1.73M)
+     Cuba($1.70M)
+     France($1.67M)
+     Mexico($1.63M)
+     Venezuela($1.61M)
+     Uruguay($1.60M)
+     Switzerland($1.58M)
+     Argentina($1.58M)
+     Jamaica($1.43M)
+
+
+5.Each year, which brand was the top seller in each country and distributor?
+-->  Country           2018             2019             2020              2021
+     Colombia          Apple($0.66M)    Apple($1.24M)    Motorola($0.35M)  LG($1.17M)
+     El Salvador       Apple($0.62M)    Nokia($0.30M)    LG($0.49M)        LG($0.85M)
+     Ireland           LG($0.52M)       LG($0.71M)       Apple($0.38M)     LG($1.08M)
+     Denmark           Motorola($0.37M) Apple($0.56M)    Apple($0.43M)     Motorola($0.84M)
+     Paraguay          LG($0.40M)       Motorola($0.54M) Apple($0.24M)     Apple($1.48M)
+     Guatemala         Apple($0.55M)    Nokia($0.39M)    Apple($0.42M)     Nokia($0.95M)
+     Brasil            Apple($0.44M)    Apple($1.12M)    Samsung($0.33M)   Samsung($0.82M)
+     Canada            Apple($0.36M)    LG($0.58M)       Samsung($0.71M)   LG($0.59M)
+     United Kingdom    LG($0.46M)       Huwai($0.36M)    Apple($0.28M)     LG($0.76M)
+     Germany           LG($0.40M)       LG($0.19M)       Nokia($0.45M)     Apple($1.20M)
+     USA               Apple($0.65M)    LG($0.45M)       Samsung($0.61M)   Apple($0.66M)
+     Portugal          Apple($0.32M)    Samsung($0.52M)  Samsung($0.77M)   LG($0.76M)
+     Spain             LG($0.77M)       Apple($0.54M)    Apple($0.21M)     LG($0.62M)
+     Peru              LG($0.30M)       LG($0.79M)       Nokia($0.27M)     LG($1.10M)
+     Chile             Apple($0.40M)    LG($0.30M)       Samsung($0.45M)   Samsung($0.61M)
+     Bolivia           Nokia($0.29M)    Apple($1.02M)    Samsung($0.21M)   LG($1.20M)
+     Cuba              Apple($0.96M)    LG($0.23M)       Apple($0.40M)     Motorola($0.45M)
+     France            LG($0.61M)       Motorola($0.49M) LG($0.32M)        LG($0.35M)
+     Mexico            Huwai($0.11M)    LG($0.33M)       LG($0.43M)        Apple($0.98M)
+     Venezuela         Apple($0.26M)    Nokia($0.20M)    Motorola($0.13M)  Apple($1.07M)
+     Uruguay           Apple($0.34M)    Motorola($0.43M) Motorola($0.30M)  Samsung($0.80M)
+     Switzerland       Apple($0.81M)    LG($0.64M)       Samsung($0.18M)   LG($0.95M)
+     Argentina         Apple($0.69M)    LG($0.43M)       LG($0.16M)        Motorola($0.71M)
+     Jamaica           LG($0.33M)       Samsung($0.51M)  Apple($0.48M)     LG($0.51M)
+
+     Distributor       2018             2019             2020              2021
+     Tottus            LG($1.98M)       Apple($3.62M)    Samsung($2.17M)   LG($4.11M)
+     Oeschle           Apple($2.30M)    LG($1.65M)       LG($1.80M)        LG($3.65M)
+     Plaza Vea         LG($1.74M)       Apple($1.81M)    Apple($0.79M)     LG($2.43M)
+     Saga Falabella    Apple($0.33M)    Apple($0.31M)    Motorola($0.41M)  LG($0.64M)
+     Ripley            Apple($1.86M)    Apple($0.75M)    Samsung($0.65M)   LG($1.43M)
+     Metro             Apple($1.47M)    LG($1.29M)       Motorola($0.77M)  Apple($2.39M)
+
+
+6.Who were the most successful sales representatives and distributors in each country?
+-->  Country              Distributor               Sales Representative
+     Colombia             Tottus($3.18M)            Tuenti($2.56M)
+     El Salvador          Tottus($1.89M)            Tuenti($3.24M)    
+     Ireland              Tottus($1.91M)            Tuenti($2.95M)
+     Denmark              Tuttus($2.78M)            Tuenti($2.15M)
+     Paraguay             Palaza Vea($1.77M)        Entel($2.08M)
+     Guatemala            Tottus($2.03M)            Entel($1.91M)
+     Brasil               Tottus($1.41M)            Tuenti($2.47M)
+     Canada               Tottus($1.74M)            Tuenti($2.02M)
+     United Kingdom       Tottus($1.80M)            Tuenti($1.91M)
+     Germany              Oeschle($1.43M)           Tuenti($1.66M)      
+     USA                  Plaza Vea($1.15M)         Tuenti($2.94M)
+     Portugal             Tottus($1.45M)            Tuenti($2.54M)
+     Spain                Plaza Vea($1.41M)         Entel($1.85M)
+     Peru                 Oeschle($1.62M)           Entel($1.90M)
+     Chile                Oeschle($1.71M)           Claro($1.75M)
+     Bolivia              Tottus($1.83M)            Entel($2.35M)
+     Cuba                 Tottus($1.83M)            Tuenti($2.08M)
+     France               Oeschle($2.04M)           Entel($1.40M)
+     Mexico               Oeschle($1.78M)           Bitpel($1.76M)
+     Venezuela            Tottus($1.23M)            Entel($1.43M)
+     Uruguay              Oeschle($1.49M)           Entel($1.47M)
+     Switzerland          Plaza Vea($1.17M)         Tuenti($1.71M)
+     Argentina            Tottus($1.48M)            Entel($1.39M)
+     Jamaica              Oeschle($1.47M)           Tuenti($1.31M)
+
+
+7.Which countries recorded the lowest and highest inventory costs from 2018–2021?
+-->  Year         Highest                  Lowest
+     2018         United Kingdom($1.93M)   Mexico($0.29M)
+     2019         Denmark($2.13M)          Venezuela($0.39M)
+     2020         Canada($1.67M)           Switzerland($0.22M)
+     2021         Colombia($3.33M)         France($1.25M)
+
+
+8.Which countries recorded the lowest and highest net profits from 2018–2021?
+-->  Year         Highest                Lowest
+     2018         El Salavador($0.66M)   Mexico($0.13M)
+     2019         Colombia($0.76M)       Cuba($0.16M)
+     2020         Germany($0.55M)        Switzerland($0.06M)
+     2021         Colombia($1.17M)       Jamaica($0.42M)
+
+
+9.Can sales trends for 2023 be predicted based on historical data?
+-->Yes,we can predict sales revenue based on given historical data(2018-2021) by usuing CAGR.
+   Predictive Sales Revenue Forecast of 2023 may be around--> $78.04M(CAGR 24.53%)
+
+
+10.What recommendations can be made to optimize net sales based on top-performing countries?
+-->
+🔎 DASHBOARD 1: SEASONAL PERFORMANCE ISSUES
+
+-->📉 Problem 1: QTD Performance is Declining
+
+QTD Revenue ↓ 25.26%
+QTD Profit ↓ 21.58%
+QTD Quantity ↓ 27.53%
+
+🎯 Business Issue:
+Demand slowdown in current quarter → possible seasonal drop or weak campaign.
+
+✅ Solution:
+Introduce seasonal discount strategy
+Launch targeted marketing for low-performing months
+Implement rolling 3-month forecast model
+Adjust inventory procurement for slow quarters
+
+-->📉 Problem 2: Revenue & Profit Dependence on Few Months
+
+Quarterly trend shows uneven distribution (Qtr-3 highest).
+🎯 Business Issue:
+Sales spike in certain quarters → unstable cash flow.
+
+✅ Solution:
+Identify peak drivers (festival season? promotions?)
+Replicate high-performing campaign in low quarters
+Introduce subscription or EMI model to smooth revenue
+
+-->📉 Problem 3: High YoY Growth But Negative MTD
+
+YoY growth >100%, but MTD shows decline.
+
+🎯 Business Issue:
+Short-term performance weakening despite historical growth.
+
+✅ Solution:
+Investigate pricing changes
+Compare competitor promotions
+Strengthen month-end push campaigns
+
+🔎 DASHBOARD 2: BRAND PERFORMANCE ISSUES
+
+-->📉 Problem 4: Overdependence on Apple & LG
+
+Apple (25.26%) + LG (25.02%) dominate market share.
+
+🎯 Business Risk:
+Revenue concentration risk. If one brand drops → major revenue hit.
+
+✅ Solution:
+Diversify brand promotions
+Introduce bundled offers on Nokia & Motorola
+Incentivize sales team to push mid-tier brands
+
+-->📉 Problem 5: Huawei & Nokia Lower Market Share
+
+Huawei = 5.66%, Nokia = 10.68%
+
+🎯 Business Issue:
+Weak brand penetration.
+
+✅ Solution:
+Launch localized campaigns
+Offer exchange bonus programs
+Target price-sensitive markets
+
+-->📉 Problem 6: Profit per Unit Imbalance
+
+Apple highest profit per unit (24.59K)
+Samsung lowest profit per unit (10.56K)
+
+🎯 Business Issue:
+High volume brands may not maximize profitability.
+
+✅ Solution:
+Reprice Samsung slightly upward
+Reduce procurement cost via vendor negotiation
+Promote higher-margin models
+
+-->📉 Problem 7: Quantity Sold ≠ Profit Leader
+
+LG highest quantity sold (40K)
+But Apple highest profitability.
+
+🎯 Business Insight:
+Volume ≠ Profit.
+
+✅ Solution:
+Shift KPI from revenue to profit margin
+Create margin-based incentive model
+
+🔎 DASHBOARD 3: DISTRIBUTOR PERFORMANCE ISSUES
+
+-->📉 Problem 8: Distributor Revenue Concentration
+
+Tottus = $36.61M (Highest)
+Saga Falabella = $5.58M (Very low)
+
+🎯 Business Risk:
+Channel dependency risk.
+
+✅ Solution:
+Expand partnerships
+Renegotiate weaker distributor contracts
+Performance-based distributor commission model
+
+-->📉 Problem 9: Uneven Operator Sales
+
+Some operators dominate specific distributors.
+
+🎯 Business Issue:
+Weak telecom bundling strategy.
+
+✅ Solution:
+Cross-bundle weaker operators
+Incentivize operator diversification
+Joint marketing campaigns with telecom operators
+
+-->📉 Problem 10: Distributor Profit Growth vs Revenue Growth Mismatch
+
+Example:
+Revenue YoY 90%
+Profit YoY 100% (Tottus)
+But some distributors show revenue growth not translating to proportional profit.
+
+🎯 Business Issue:
+Margin leakage.
+
+✅ Solution:
+Audit discount structures
+Review commission %
+Implement contribution margin analysis per distributor
